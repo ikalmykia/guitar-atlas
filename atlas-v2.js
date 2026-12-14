@@ -1,4 +1,4 @@
-/* Guitar Atlas 2.0 — educational modules */
+/* Guitar Atlas 2.1 — educational modules */
 (function atlasV2(){
 'use strict';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,7 +33,7 @@ section('learn','Музыкальная грамота — учебник','Кр
 const style=document.createElement('style');style.textContent=`
 .v2nav{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 16px;padding:8px 0}.v2nav button{font-size:13px;padding:7px 10px}.v2nav button.active{background:var(--blue);color:white;border-color:var(--blue)}[hidden]{display:none!important}.v2section h2{font-size:25px}.v2input{max-width:100%;font-size:16px;flex:1;min-width:110px}.v2controls{margin:15px 0}.v2out{margin:12px 0}.v2tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px;margin:12px 0}.v2tile{background:#f4f7fc;border:1px solid var(--line);border-radius:11px;padding:12px}.v2tile b{font-size:20px;display:block}.v2tag{display:inline-block;padding:6px 10px;border-radius:8px;background:#edf2fa;margin:3px;font-weight:650}.v2wheel{display:block;width:min(100%,440px);margin:8px auto}.v2section .neck{min-width:690px}.v2choices{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.v2good{color:#167b65;font-weight:700}.v2bad{color:#a23138;font-weight:700}.v2lesson{border-top:1px solid var(--line);padding:16px 0}.v2lesson h3{font-size:19px}.v2lesson p{max-width:100ch}.v2section .active{border-color:var(--blue);background:#e8effe}.v2note{cursor:pointer}.v2note:focus{outline:none}.v2note:focus rect{stroke:#17243a;stroke-width:3}.v2table{overflow-x:auto}.v2table table{min-width:430px}.v2tablink{font-weight:650}.v2tablink:hover{text-decoration:underline}@media(max-width:700px){.v2nav{gap:5px}.v2nav button{font-size:12px;padding:6px 8px}.v2section h2{font-size:22px}}@media print{.v2nav,.v2controls,.v2choices{display:none!important}.v2lesson{break-inside:avoid}.v2section .neck{min-width:0}.v2section{border:0}.v2tile{border:1px solid #ccc}}
 `;document.head.append(style);
-footer.textContent='Гитарный атлас 2.0 · Стандартный строй EADGBE · Автономное приложение · Синтезированный звук · Учебные классификации условны.';
+footer.textContent='Гитарный атлас 2.1 · Стандартный строй EADGBE · Автономное приложение · Синтезированный звук · Учебные классификации условны.';
 function tab(id){if(!panels.some(x=>x[0]===id))id='chords';for(const [k] of panels){$('v2-'+k).hidden=k!==id;nav.querySelector(`[data-tab="${k}"]`).classList.toggle('active',k===id)}if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);}
 nav.addEventListener('click',e=>{let b=e.target.closest('[data-tab]');if(b)tab(b.dataset.tab)});
 window.addEventListener('hashchange',()=>tab(location.hash.slice(1)));
