@@ -201,7 +201,7 @@ globalThis.ATLAS_MESSAGES = Object.freeze({
   "tools.music_theory_tutorial": "Музыкальная грамота — учебник",
   "tools.short_lessons_based_on_the_atlas_print_or_save_as_pdf_u": "Краткие уроки по материалам нашего атласа. Можно распечатать или сохранить в PDF через диалог браузера.",
   "tools.print_save_pdf": "Печать / сохранить PDF",
-  "tools.guitar_atlas_2_1_standard_tuning_eadgbe_standalone_appl": "Гитарный атлас 2.1 · Стандартный строй EADGBE · Автономное приложение · Синтезированный звук · Учебные классификации условны.",
+  "tools.guitar_atlas_2_1_standard_tuning_eadgbe_standalone_appl": "Гитарный атлас 2.2 · Стандартный строй EADGBE · Автономное приложение · Синтезированный звук · Учебные классификации условны.",
   "tools.identical_pitch": "Совпадение высоты.",
   "tools.sharp_close_sound": "Резкое тесное звучание.",
   "tools.mild_tension": "Лёгкое напряжение.",

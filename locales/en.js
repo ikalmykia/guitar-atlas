@@ -201,7 +201,7 @@ globalThis.ATLAS_MESSAGES = Object.freeze({
   "tools.music_theory_tutorial": "Music theory tutorial",
   "tools.short_lessons_based_on_the_atlas_print_or_save_as_pdf_u": "Short lessons based on the atlas. Print or save as PDF using the browser print dialog.",
   "tools.print_save_pdf": "Print / save PDF",
-  "tools.guitar_atlas_2_1_standard_tuning_eadgbe_standalone_appl": "Guitar Atlas 2.1 · Standard tuning EADGBE · Standalone application · Synthesized audio · Educational classifications are contextual.",
+  "tools.guitar_atlas_2_1_standard_tuning_eadgbe_standalone_appl": "Guitar Atlas 2.2 · Standard tuning EADGBE · Standalone application · Synthesized audio · Educational classifications are contextual.",
   "tools.identical_pitch": "Identical pitch.",
   "tools.sharp_close_sound": "Sharp, close sound.",
   "tools.mild_tension": "Mild tension.",
