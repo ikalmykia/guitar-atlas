@@ -6,6 +6,8 @@
 
 [![Открыть приложение](https://img.shields.io/badge/Открыть-Гитарный_атлас-255bc2?style=for-the-badge)](https://ikalmykia.github.io/guitar-atlas/)
 
+[Все приложения / All applications](https://ikalmykia.github.io/)
+
 **Текущая версия: 2.2**
 
 [Русский](https://ikalmykia.github.io/guitar-atlas/) · [English](https://ikalmykia.github.io/guitar-atlas/en/) · [Карта сайта / Sitemap](https://ikalmykia.github.io/guitar-atlas/sitemap.xml)
